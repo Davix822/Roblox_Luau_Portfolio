@@ -46,6 +46,7 @@ local function closeLoading()
 
 	fadeOverlay:Destroy()
 	loadGui.Enabled = false
+	print("Loaded")
 end
 
 autoCloseThread = task.delay(15, closeLoading)
