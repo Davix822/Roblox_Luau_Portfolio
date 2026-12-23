@@ -38,7 +38,7 @@ local function savePlayerData(player)
 	local playerKey = "Player_" .. player.UserId
 	pcall(function()
 		playerDataStore:SetAsync(playerKey, money.Value)
-		print(player.userId .. " has " money.Value)
+		print(player.UserId .. " has " .. money.Value)
 	end)
 end
 
