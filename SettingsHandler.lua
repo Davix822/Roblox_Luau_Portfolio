@@ -23,10 +23,12 @@ local function toggleMusic()
 		onOff1.Text = "OFF"
 		onOff1.BackgroundColor3 = Color3.fromRGB(255, 60, 60)
 		backgroundMusic.Volume = 0
+		print("Music OFF")
 	else
 		onOff1.Text = "ON"
 		onOff1.BackgroundColor3 = Color3.fromRGB(0, 220, 60)
 		backgroundMusic.Volume = 0.5
+		print("Music ON")
 	end
 end
 
@@ -36,9 +38,11 @@ local function toggleUI()
 	if isTurningOff then
 		onOff2.Text = "OFF"
 		onOff2.BackgroundColor3 = Color3.fromRGB(255, 60, 60)
+		print("UI OFF")
 	else
 		onOff2.Text = "ON"
 		onOff2.BackgroundColor3 = Color3.fromRGB(0, 220, 60)
+		print("UI ON")
 	end
 
 	for _, gui in playerGui:GetChildren() do
